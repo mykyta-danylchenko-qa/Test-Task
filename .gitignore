@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Playwright output and saved session
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Allure output and local run history
+/allure-results/
+/allure-report/
+/allure-history/
+
+# Secrets
+.env
+
+# Task documents and test cases (kept locally, not published)
+/docs/
+
+# Local tooling, AI assistant rules, editors and OS files
+/CLAUDE.md
+.playwright-mcp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

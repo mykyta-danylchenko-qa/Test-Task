@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@playwright/mcp": "^0.0.88",
+    "playwright": "^1.66.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test tests/login",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "allure:last-run": "allure generate allure-results --output allure-report --clean",
+    "allure:history": "allure generate allure-results --output allure-report --clean --config allure-history.config.mjs",
+    "allure:open": "allure open allure-report"
+  }
+}
